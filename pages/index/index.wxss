@@ -1,0 +1,82 @@
+.status-card {
+  background: linear-gradient(135deg, #eef2ff, #f6eefc);
+}
+
+.status-icon {
+  font-size: 56rpx;
+}
+
+.status-text {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.link {
+  color: #5b8def;
+  font-size: 26rpx;
+}
+
+.add-btn {
+  padding: 10rpx 24rpx;
+}
+
+.empty {
+  padding: 40rpx 0;
+  text-align: center;
+}
+
+.event-item {
+  padding: 20rpx 0;
+  border-top: 1rpx solid #f0f0f2;
+}
+
+.event-item:first-of-type {
+  border-top: none;
+}
+
+.event-title {
+  font-size: 30rpx;
+  font-weight: 500;
+}
+
+.tag-future {
+  background: #eaf1ff;
+  color: #5b8def;
+}
+
+.tag-past {
+  background: #f4f4f6;
+  color: #8e8e93;
+}
+
+.tag-today {
+  background: #fff0e6;
+  color: #ff8a3d;
+}
+
+.delete-x {
+  color: #c7c7cc;
+  font-size: 28rpx;
+  padding: 0 8rpx;
+}
+
+.gap-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14rpx 0;
+  border-top: 1rpx solid #f0f0f2;
+  font-size: 26rpx;
+}
+
+.gap-item:first-of-type {
+  border-top: none;
+}
+
+.gap-names {
+  color: #48484a;
+}
+
+.gap-days {
+  color: #5b8def;
+  font-weight: 600;
+}

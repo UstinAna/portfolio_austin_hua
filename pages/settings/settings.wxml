@@ -1,0 +1,30 @@
+<view class="container">
+
+  <view class="muted intro">设置常用地点后，首页会根据你当前的位置自动显示状态（在家 / 在公司 / 在老家休息）。可点击"使用当前位置"快速填入。</view>
+
+  <block wx:for="{{['home','work','laojia']}}" wx:key="*this" wx:for-item="key">
+    <view class="card">
+      <view class="section-title">{{forms[key].name}}</view>
+
+      <view class="field">
+        <view class="field-label">名称</view>
+        <input class="field-input" value="{{forms[key].name}}" data-place="{{key}}" bindinput="onNameInput" />
+      </view>
+
+      <view class="row" style="gap: 16rpx;">
+        <view class="field" style="flex:1;">
+          <view class="field-label">纬度</view>
+          <input class="field-input" type="digit" placeholder="latitude" value="{{forms[key].latitude}}" data-place="{{key}}" bindinput="onLatInput" />
+        </view>
+        <view class="field" style="flex:1;">
+          <view class="field-label">经度</view>
+          <input class="field-input" type="digit" placeholder="longitude" value="{{forms[key].longitude}}" data-place="{{key}}" bindinput="onLngInput" />
+        </view>
+      </view>
+
+      <view class="btn-secondary" data-place="{{key}}" bindtap="useCurrentLocation">📍 使用当前位置</view>
+    </view>
+  </block>
+
+  <view class="btn-primary" bindtap="save">保存设置</view>
+</view>

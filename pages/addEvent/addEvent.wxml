@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="card">
+    <view class="field">
+      <view class="field-label">事件名称</view>
+      <input class="field-input" placeholder="例如：项目截止日 / 生日 / 纪念日" value="{{title}}" bindinput="onTitleInput" />
+    </view>
+
+    <view class="field">
+      <view class="field-label">日期</view>
+      <picker mode="date" value="{{date}}" bindchange="onDateChange">
+        <view class="field-input picker-display">{{date}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <view class="field-label">备注（选填）</view>
+      <input class="field-input" placeholder="补充说明" value="{{note}}" bindinput="onNoteInput" />
+    </view>
+  </view>
+
+  <view class="btn-primary" bindtap="save">保存事件</view>
+</view>
